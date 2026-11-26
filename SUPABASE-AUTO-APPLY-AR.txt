@@ -1,0 +1,18 @@
+تفعيل تحديث Supabase تلقائيًا
+
+أضف ملفات المشروع إلى GitHub وارفعها إلى فرع main.
+
+للتفعيل التلقائي لأول مرة، افتح GitHub للمستودع ثم:
+Settings > Secrets and variables > Actions > New repository secret
+
+أضف السرّين التاليين:
+1) SUPABASE_ACCESS_TOKEN: أنشئه من حساب Supabase > Account > Access Tokens.
+2) SUPABASE_DB_PASSWORD: كلمة مرور قاعدة بيانات مشروع Supabase (ليست anon/publishable key).
+
+بعد حفظ السرّين، شغّل workflow باسم Apply Supabase migrations من تبويب Actions، أو ادفع commit جديدًا يغيّر ملفات supabase/ إلى فرع main.
+سيقوم GitHub Actions بتطبيق ملفات الترحيل الموجودة في supabase/migrations تلقائيًا.
+
+مهم:
+- لا تضع كلمات المرور أو service_role key داخل ملفات الموقع أو GitHub repository.
+- هذا الترحيل يضيف حماية لتحديث طلبات العملاء فقط، ولا يحذف المستخدمين أو الطلبات أو المنتجات.
+- يلزم إعداد السرّين مرة واحدة؛ لا يمكن لملف داخل الموقع الاتصال بقاعدة البيانات بصلاحيات الإدارة أو تنفيذ SQL بأمان دون اعتماد موثوق.
