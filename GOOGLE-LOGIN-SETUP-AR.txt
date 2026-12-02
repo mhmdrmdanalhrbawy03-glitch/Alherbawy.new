@@ -5,7 +5,7 @@
 أولاً — إعداد Google Cloud:
 1) افتح Google Cloud Console وأنشئ OAuth Client ID من النوع Web application.
 2) في Authorized redirect URIs أضف رابط Callback الذي يظهر حرفيًا داخل إعدادات Google Provider في Supabase. غالبًا يكون بالشكل:
-   https://vpifivtsydbkhreszkuk.supabase.co/auth/v1/callback
+   https://vdoiztnlnvznriblzqsd.supabase.co/auth/v1/callback
 3) احفظ Client ID وClient Secret.
 
 ثانيًا — إعداد Supabase:

@@ -1,6 +1,6 @@
-// إعداد الاتصال بمشروع Supabase الخاص بمؤسسة الحرباوي
-// هذا Publishable Key مخصص للاستخدام في واجهة الموقع، مع ضرورة تفعيل RLS وسياساته.
+// Supabase browser configuration for مؤسسة الحرباوي.
+// Publishable keys are intended for browser use. Never place service_role keys here.
 window.SUPABASE_CONFIG = {
-  url: 'https://vpifivtsydbkhreszkuk.supabase.co',
-  anonKey: 'sb_publishable_lu5Y96NRQ9EskQikm4bpHA_Z_wmHqiB'
+  url: 'https://vdoiztnlnvznriblzqsd.supabase.co',
+  anonKey: 'sb_publishable_rUTHK9UCqebfPHgLkzTsUA_tWFt5anV'
 };
